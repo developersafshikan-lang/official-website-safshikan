@@ -24,3 +24,9 @@ yarn-error.log*
 .idea/
 
 .vercel
+
+# Private CMS local config and backups
+.env.cms
+.env.cms.*
+.cms-phase2-backup/
+.blogs-phase1-backup/
