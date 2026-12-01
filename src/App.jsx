@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Intro from './components/Intro';
+import DroneConfigurator from './components/DroneConfigurator';
 import Icon from './components/Icon';
 import useSiteMotion from './hooks/useSiteMotion';
 
@@ -842,6 +843,7 @@ export default function App() {
 
         <Hero onSelectCategory={setActiveCategory} />
         <Intro />
+        <DroneConfigurator products={OFFICIAL_SAFSHIKAN_PRODUCTS} />
 
         {/* PRODUCT FLEET & PLATFORMS SECTION (DAS Defence Solutions Matrix Style) */}
         <section id="platforms" className="site-section section-platforms py-20 md:py-28 border-t border-slate-800/80 bg-[#0B101D]">
