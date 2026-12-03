@@ -399,7 +399,6 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     '/assets/drone-galleries/505.jpg',
     '/assets/drone-galleries/506.jpg',
     '/assets/drone-galleries/507.jpg',
-    '/assets/drone-galleries/508.jpg',
 ],
     description: 'Commercial-grade ultra heavy agricultural drone with 50L capacity (spray & granular spreading). Engineered for vast farm acreage with high-velocity atomizing sprinklers delivering up to 16L/min.',
     specs: {
