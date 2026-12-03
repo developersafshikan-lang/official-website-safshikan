@@ -1,4 +1,5 @@
 import ProductVisual from './components/ProductVisual';
+import DroneProductModal, { hasProductExplorer } from './components/DroneProductModal';
 import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -15,7 +16,14 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: 'Military-Grade Tactical UAS',
     tagline: 'High-Endurance Tactical UAS with 6x 60mm Mortar Modular Rack',
-    image: './assets/grim_reaper_optimized.jpg',
+    image: './assets/drone-galleries/Grim1.jpg',
+	gallery: [
+    '/assets/drone-galleries/Grim2.jpg',
+    '/assets/drone-galleries/Grim3.jpg',
+    '/assets/drone-galleries/Grim4.jpg',
+	'/assets/drone-galleries/Grim5.jpg',
+    '/assets/drone-galleries/Grim6.jpg',
+],
     description: 'Military-grade tactical UAS built for high-endurance missions and precision kinetic delivery. Features a custom modular rack for independent delivery of six 60mm mortars, centimeter-level RTK positioning, dual-sensor Thermal/Visible payload, and 4G C2 datalink.',
     specs: {
       payload: 'Custom Rack for 6x 60mm Mortars',
@@ -38,7 +46,15 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: 'Heavy-Lift Tactical UAS',
     tagline: 'High-Capacity Heavy-Lift Tactical UAS for BVLOS Operations',
-    image: './assets/bvlos_catalog_actual_optimized.jpg',
+    image: './assets/drone-galleries/BVLOS1.jpg',
+	gallery: [
+    '/assets/drone-galleries/BVLOS2.jpg',
+    '/assets/drone-galleries/BVLOS3.jpg',
+	'/assets/drone-galleries/BVLOS4.png',
+    '/assets/drone-galleries/BVLOS5.png',
+	'/assets/drone-galleries/BVLOS6.png',
+	'/assets/drone-galleries/BVLOS7.png',
+],
     description: 'High-capacity, heavy-lift tactical UAS engineered for Beyond Visual Line of Sight (BVLOS) long-range logistics and mission-critical delivery. Utilizes a network-centric 4G architecture to ensure secure, global command and control up to 25km radius with a 16kg payload.',
     specs: {
       payload: '16 kg Maximum Heavy-Lift Payload',
@@ -60,7 +76,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: 'Police-Grade Security Drone',
     tagline: 'Advanced Security & Night Surveillance with Megaphone',
-    image: './assets/sentinel_catalog_optimized.jpg',
+    image: './assets/drone-galleries/Vigilance1.png',
+	gallery: [
+    '/assets/drone-galleries/Vigilance2.png',
+    '/assets/drone-galleries/Vigilance3.png',
+	'/assets/drone-galleries/Vigilance4.png',
+    '/assets/drone-galleries/Vigilance5.png',
+	'/assets/drone-galleries/Vigilance6.png',
+	'/assets/drone-galleries/Vigilance7.png',
+	'/assets/drone-galleries/Vigilance8.png',
+],
     description: 'Police-grade security drone specifically designed for surveillance, night operations, and emergency communication. Features multi-sensor camera with 640x480 thermal zoom and a high-output megaphone built into a rugged all-weather carbon fiber airframe.',
     specs: {
       payload: '5 kg Maximum Payload Capacity',
@@ -82,7 +107,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '10-Inch Tactical Delivery UAS',
     tagline: 'Short-Range 10-Inch UAS for Single 60mm Mortar Delivery',
-    image: './assets/sovraan_1_catalog_optimized.jpg',
+    image: './assets/drone-galleries/Edith1.png',
+	gallery: [
+    '/assets/drone-galleries/Edith2.png',
+    '/assets/drone-galleries/Edith3.png',
+    '/assets/drone-galleries/Edith4.png',
+    '/assets/drone-galleries/Edith5.png',
+    '/assets/drone-galleries/Edith6.png',
+    '/assets/drone-galleries/Edith7.png',
+    '/assets/drone-galleries/Edith8.png',
+],
     description: 'Versatile 10-inch tactical UAS designed for precise short-range delivery operations. Engineered for transporting specialized single 60mm mortar payloads across challenging operational environments.',
     specs: {
       platform: '10-Inch Tactical Delivery UAS',
@@ -104,7 +138,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '10-Inch Dual Grenade Delivery UAS',
     tagline: 'Tactical UAS for Simultaneous Delivery of 2x 750g Grenades',
-    image: './assets/sovraan_2_catalog_optimized.jpg',
+    image: './assets/drone-galleries/Sovran1.png',
+	gallery: [
+    '/assets/drone-galleries/Sovran2.png',
+    '/assets/drone-galleries/Sovran3.png',
+    '/assets/drone-galleries/Sovran4.png',
+    '/assets/drone-galleries/Sovran5.png',
+    '/assets/drone-galleries/Sovran6.png',
+    '/assets/drone-galleries/Sovran7.png',
+    '/assets/drone-galleries/Sovran8.png',
+],
     description: 'Specialized 10-inch tactical UAS designed for dual-payload delivery operations. Features an integrated dual-sensor system (640x480 thermal and 2K visible camera) for simultaneous transport of two 750g grenades.',
     specs: {
       platform: '10-Inch Tactical Delivery UAS',
@@ -126,7 +169,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '10-Inch Reconnaissance & EW Anti-Jamming',
     tagline: 'Tactical ISR UAS with 22x Zoom, Thermal Optics & EW Anti-Jamming',
-    image: './assets/sovraan_3_catalog_optimized.jpg',
+    image: './assets/drone-galleries/yellow_01.jpg',
+	gallery: [
+    '/assets/drone-galleries/yellow_02.jpg',
+    '/assets/drone-galleries/yellow_03.jpg',
+    '/assets/drone-galleries/yellow_04.jpg',
+    '/assets/drone-galleries/yellow_05.jpg',
+    '/assets/drone-galleries/yellow_06.jpg',
+    '/assets/drone-galleries/yellow_07.jpg',
+    '/assets/drone-galleries/yellow_08.jpg',
+],
     description: 'Specialized 10-inch tactical UAS designed for tactical level reconnaissance and night operations. Equipped with Thermal & Visible camera with 22x extended zoom and hardware anti-jamming module to monitor targets undetected.',
     specs: {
       platform: '10-Inch Tactical Reconnaissance UAS',
@@ -149,7 +201,17 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '7-Inch Digital FPV Platform',
     tagline: 'High-Agility Digital FPV UAV with 4K HD Feed',
-    image: './assets/7inch_digital_catalog_optimized.jpg',
+    image: './assets/drone-galleries/7iD1.jpg',
+	gallery: [
+    '/assets/drone-galleries/7iD2.jpg',
+    '/assets/drone-galleries/7iD3.jpg',
+    '/assets/drone-galleries/7iD4.jpg',
+    '/assets/drone-galleries/7iD5.jpg',
+    '/assets/drone-galleries/7iD6.jpg',
+    '/assets/drone-galleries/7iD7.jpg',
+    '/assets/drone-galleries/7iD8.jpg',
+    '/assets/drone-galleries/7iD9.jpg',
+],
     description: 'High-agility tactical kamikaze platform engineered for precision one-way missions. Optimized for low-latency 4K digital video feedback and high maneuverability carrying a 750g tactical payload.',
     specs: {
       platform: '7-Inch FPV Digital UAV',
@@ -171,7 +233,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '7-Inch Analog FPV Platform',
     tagline: 'Zero-Latency Analog FPV UAV with Foxeer & Patch Antenna',
-    image: './assets/7inch_analog_catalog_optimized.jpg',
+    image: './assets/drone-galleries/7iA1.jpg',
+	gallery: [
+    '/assets/drone-galleries/7iA2.jpg',
+    '/assets/drone-galleries/7iA3.jpg',
+    '/assets/drone-galleries/7iA4.jpg',
+    '/assets/drone-galleries/7iA5.jpg',
+    '/assets/drone-galleries/7iA6.jpg',
+    '/assets/drone-galleries/7iA7.jpg',
+    '/assets/drone-galleries/7iA8.jpg',
+],
     description: 'Specialized tactical kamikaze platform designed for rapid deployment and high-agility maneuvers. Optimized for zero-latency feedback via an analog link, Foxeer antenna, and high-gain patch antenna.',
     specs: {
       platform: '7-Inch FPV Analog UAV',
@@ -194,7 +265,17 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '5-Inch Digital FPV Platform',
     tagline: 'Compact Tactical Interceptor with Digital DJI Video System',
-    image: './assets/5inch_digital_catalog_optimized.jpg',
+    image: './assets/drone-galleries/5iD1.jpg',
+	gallery: [
+    '/assets/drone-galleries/5iD2.jpg',
+    '/assets/drone-galleries/5iD3.jpg',
+    '/assets/drone-galleries/5iD4.jpg',
+    '/assets/drone-galleries/5iD5.jpg',
+    '/assets/drone-galleries/5iD6.jpg',
+    '/assets/drone-galleries/5iD7.jpg',
+    '/assets/drone-galleries/5iD8.jpg',
+    '/assets/drone-galleries/5iD9.jpg',
+],
     description: 'Compact, high-velocity tactical interceptor designed for surgical precision in short-range operations. Leverages an integrated Digital DJI Video system for unmatched visual clarity carrying a 300g precision payload.',
     specs: {
       platform: '5-Inch FPV Digital UAV',
@@ -216,7 +297,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Defense & Armed Reconnaissance',
     category: '5-Inch Analog FPV Platform',
     tagline: 'Ultra-Responsive FPV UAV with Zero-Latency Analog Feed',
-    image: './assets/5inch_analog_catalog_optimized.jpg',
+    image: './assets/drone-galleries/5iA1.jpg',
+	gallery: [
+    '/assets/drone-galleries/5iA2.jpg',
+    '/assets/drone-galleries/5iA3.jpg',
+    '/assets/drone-galleries/5iA4.jpg',
+    '/assets/drone-galleries/5iA5.jpg',
+    '/assets/drone-galleries/5iA6.jpg',
+    '/assets/drone-galleries/5iA7.jpg',
+    '/assets/drone-galleries/5iA8.jpg',
+],
     description: 'Ultra-responsive, small-form tactical asset engineered for rapid engagement in restricted environments. Prioritizes a high power-to-weight ratio and robust analog interface carrying a 300g payload.',
     specs: {
       platform: '5-Inch FPV Analog UAV',
@@ -239,7 +329,15 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Agriculture & Civil Solutions',
     category: 'Precision Agriculture Sprayer',
     tagline: 'Efficient Aerial Spraying Solution (96 Acres / Day)',
-    image: './assets/agron_10l_catalog_optimized.jpg',
+    image: './assets/drone-galleries/AGRON10 1.jpg',
+	gallery: [
+    '/assets/drone-galleries/AGRON10 2.jpg',
+    '/assets/drone-galleries/AGRON10 3.jpg',
+    '/assets/drone-galleries/AGRON10 4.jpg',
+    '/assets/drone-galleries/AGRON10 5.jpg',
+    '/assets/drone-galleries/AGRON10 6.jpg',
+    '/assets/drone-galleries/AGRON10 7.jpg',
+],
     description: 'High-efficiency aerial spraying platform designed for plain field crops. Features 10-liter spray tank, 4-axis sprinklers (up to 5L/min flow), 5km dual-frequency link, and front/back/down terrain-following radar.',
     specs: {
       payload: '10 Liters Spray Tank',
@@ -262,7 +360,15 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Agriculture & Civil Solutions',
     category: 'Commercial Farm & Orchard Heavy Sprayer',
     tagline: 'Heavy-Lift Agricultural System (336 Acres / Day)',
-    image: './assets/agron_30l_catalog_optimized.jpg',
+    image: './assets/drone-galleries/301.jpg',
+	gallery: [
+    '/assets/drone-galleries/302.jpg',
+    '/assets/drone-galleries/303.jpg',
+    '/assets/drone-galleries/304.jpg',
+    '/assets/drone-galleries/305.jpg',
+    '/assets/drone-galleries/306.jpg',
+    '/assets/drone-galleries/307.jpg',
+],
     description: 'Commercial-grade heavy agricultural drone with 30L spray tank and 50L spreading tank. Engineered for large farms and orchards with dual centrifugal sprinklers delivering up to 16L/min.',
     specs: {
       payload: '30L Spray Tank | 50L Spreading Tank',
@@ -285,7 +391,16 @@ const OFFICIAL_SAFSHIKAN_PRODUCTS = [
     sector: 'Agriculture & Civil Solutions',
     category: 'Ultra Heavy-Lift Sprayer & Spreader',
     tagline: 'Ultra Heavy-Lift Agricultural System (336+ Acres / Day)',
-    image: './assets/agron_z50p.jpeg',
+    image: './assets/drone-galleries/501.jpg',
+	gallery: [
+    '/assets/drone-galleries/502.jpg',
+    '/assets/drone-galleries/503.jpg',
+    '/assets/drone-galleries/504.jpg',
+    '/assets/drone-galleries/505.jpg',
+    '/assets/drone-galleries/506.jpg',
+    '/assets/drone-galleries/507.jpg',
+    '/assets/drone-galleries/508.jpg',
+],
     description: 'Commercial-grade ultra heavy agricultural drone with 50L capacity (spray & granular spreading). Engineered for vast farm acreage with high-velocity atomizing sprinklers delivering up to 16L/min.',
     specs: {
       payload: '50L Tank (Liquid Spray & Granular Spreading)',
@@ -890,6 +1005,8 @@ export default function App() {
                 <div key={product.id} className="fleet-item" data-reveal="" style={{ '--reveal-delay': `${(productIndex % 3) * 70}ms` }}>
                 <div
                   data-motion-card=""
+                  data-product-explorer={hasProductExplorer(product)}
+                  onClick={hasProductExplorer(product) ? event => { if (!event.target.closest('button, a, input, select, textarea')) setSelectedDrone(product); } : undefined}
                   className="fleet-card card-clean rounded-2xl overflow-hidden flex flex-col group"
                 >
                   {/* Product Photography */}
@@ -1611,7 +1728,10 @@ export default function App() {
       </footer>
 
       {/* TECHNICAL SPEC SHEET MODAL */}
-      {selectedDrone && (
+      {selectedDrone && hasProductExplorer(selectedDrone) && (
+        <DroneProductModal key={selectedDrone.id} product={selectedDrone} onClose={() => setSelectedDrone(null)} onRequest={openRfpForProduct} />
+      )}
+      {selectedDrone && !hasProductExplorer(selectedDrone) && (
         <div className="site-modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
           <div className="bg-[#0F172A] border border-slate-700 max-w-2xl w-full p-6 sm:p-8 rounded-2xl space-y-6 shadow-2xl relative my-8">
 
