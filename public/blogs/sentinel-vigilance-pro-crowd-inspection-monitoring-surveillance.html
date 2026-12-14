@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentinel Vigilance Pro: Crowd & Thermal Drone | SAFSHIKAN</title>
+  <meta name="description" content="Explore Sentinel Vigilance Pro by Safshikan: 4K target tracking, 640x480 thermal crowd analysis, public announcement speaker, 60-min flight & 4G telemetry." />
+  <link rel="canonical" href="https://www.safshikan.com/blogs/sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SAFSHIKAN" />
+  <meta property="og:title" content="Sentinel Vigilance Pro: Crowd & Thermal Drone | SAFSHIKAN" />
+  <meta property="og:description" content="Explore Sentinel Vigilance Pro by Safshikan: 4K target tracking, 640x480 thermal crowd analysis, public announcement speaker, 60-min flight & 4G telemetry." />
+  <meta property="og:url" content="https://www.safshikan.com/blogs/sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance" />
+  <meta property="og:image" content="https://www.safshikan.com/assets/blogs/usecases/sentinel-vigilance-pro-crowd-control-infographic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sentinel Vigilance Pro: Crowd & Thermal Drone | SAFSHIKAN" />
+  <meta name="twitter:description" content="Explore Sentinel Vigilance Pro by Safshikan: 4K target tracking, 640x480 thermal crowd analysis, public announcement speaker, 60-min flight & 4G telemetry." />
+  <meta name="twitter:image" content="https://www.safshikan.com/assets/blogs/usecases/sentinel-vigilance-pro-crowd-control-infographic.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --home-bg: #06131c;
+      --theme-panel: #0b202e;
+      --sb-featured: #0c202d;
+      --sb-card: #0b1c29;
+      --sb-box: #071923;
+      --home-accent: #7bd2fb;
+      --btn-primary: #a2dff9;
+      --sb-accent: #9ad6eb;
+      --theme-ink: #e8f4fc;
+      --home-muted: #b2c2cf;
+      --theme-muted: #a9bdcc;
+      --theme-line: rgba(152, 206, 234, 0.18);
+      --sb-border: rgba(130, 175, 197, 0.22);
+      --sb-border-hover: #9ad6eb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--home-bg);
+      color: var(--theme-ink);
+      font-family: 'Inter', Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-heading { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .home-container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    a { color: inherit; text-decoration: none; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #041019f0;
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid #a4d0e724;
+    }
+    .site-header__inner {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .site-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.18em;
+      color: #eef7fb;
+    }
+    .site-brand img { width: 44px; height: 44px; object-fit: contain; }
+    .site-header__actions { display: flex; align-items: center; gap: 12px; }
+    .home-button--outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(154, 214, 235, 0.38);
+      font-size: 13px;
+      font-weight: 600;
+      color: #eef7fb;
+      transition: all 0.2s ease;
+    }
+    .home-button--outline:hover {
+      border-color: var(--home-accent);
+      background: rgba(123, 210, 251, 0.08);
+      color: var(--home-accent);
+    }
+    .mobile-menu-toggle {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(154, 214, 235, 0.35);
+      background: #071923;
+      color: #eef7fb;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .nav-drawer {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 10, 16, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 80;
+      display: none;
+      justify-content: flex-end;
+    }
+    .nav-drawer.open { display: flex; }
+    .nav-drawer__panel {
+      width: min(360px, 100%);
+      background: #061520;
+      border-left: 1px solid var(--sb-border);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .nav-drawer__panel a {
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #d9ecf7;
+    }
+    .nav-drawer__panel a:hover, .nav-drawer__panel a.current {
+      background: #0b202e;
+      color: var(--home-accent);
+    }
+
+    .sb-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 64px 0 48px;
+      background:
+        radial-gradient(ellipse at 79% 25%, #2a5163 0%, transparent 51%),
+        linear-gradient(125deg, #071923, #102d3a 65%, #06131c);
+      border-bottom: 1px solid var(--theme-line);
+    }
+    .sb-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #9bd4eb30 1px, transparent 1px),
+        linear-gradient(to bottom, #9bd4eb30 1px, transparent 1px);
+      background-size: 62px 62px;
+      opacity: 0.13;
+      pointer-events: none;
+    }
+    .sb-hero-inner { position: relative; z-index: 1; }
+    .sb-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--sb-accent);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .sb-hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(32px, 4.6vw, 52px);
+      font-weight: 800;
+      line-height: 1.08;
+      color: #eef7fb;
+      max-width: 780px;
+      margin-bottom: 14px;
+    }
+    .sb-hero p { color: var(--home-muted); font-size: 16px; max-width: 680px; }
+
+    .section-head { display: flex; justify-content: space-between; align-items: center; padding: 32px 0 20px; }
+    .section-head h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; color: #eef7fb; }
+    .sb-featured {
+      display: grid;
+      grid-template-columns: 1.18fr 1fr;
+      background: var(--sb-featured);
+      border: 1px solid var(--sb-border);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 56px;
+      cursor: pointer;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+    .sb-featured:hover { border-color: var(--sb-border-hover); transform: translateY(-2px); }
+    .sb-featured__media { min-height: 340px; background: #04111a; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 12px; }
+    .sb-featured__media img { width: 100%; height: 100%; max-height: 460px; object-fit: contain; display: block; border-radius: 10px; }
+    .sb-featured__body { padding: 34px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+    .sb-featured__body h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 25px; line-height: 1.24; color: #eef7fb; }
+    .sb-featured__body p { color: var(--home-muted); font-size: 14.5px; }
+
+    .badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .badge-cat {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--home-accent);
+      background: rgba(123, 210, 251, 0.1);
+      border: 1px solid rgba(123, 210, 251, 0.28);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .badge-meta { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--theme-muted); }
+    .chip-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .chip {
+      font-size: 11.5px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--sb-box);
+      border: 1px solid rgba(145, 197, 223, 0.2);
+      color: #cbe2ef;
+    }
+    .chip.nation { border-color: rgba(52, 211, 153, 0.35); color: #a7f3d0; background: rgba(6, 78, 59, 0.24); }
+    .chip.dept { border-color: rgba(123, 210, 251, 0.35); color: #bae6fd; background: rgba(12, 74, 110, 0.28); }
+
+    .article-wrap { padding: 34px 0 76px; }
+    .top-bar-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--home-accent);
+      font-size: 13px;
+      font-weight: 600;
+      background: none;
+      border: 1px solid rgba(123, 210, 251, 0.3);
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .back-btn:hover { background: rgba(123, 210, 251, 0.1); }
+    .article-header h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(28px, 3.8vw, 44px); line-height: 1.15; color: #eef7fb; margin: 14px 0; }
+
+    .transparent-stage {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      align-items: center;
+      background:
+        radial-gradient(circle at 28% 50%, rgba(123, 210, 251, 0.16), transparent 60%),
+        linear-gradient(135deg, #071923, #0b2230);
+      border: 1px solid rgba(123, 210, 251, 0.28);
+      border-radius: 18px;
+      padding: 28px 32px;
+      margin: 24px 0;
+    }
+    .transparent-stage__img { display: flex; align-items: center; justify-content: center; padding: 4px; }
+    .transparent-stage__img img {
+      width: 100%;
+      aspect-ratio: 1600 / 928;
+      height: auto;
+      object-fit: contain;
+      border-radius: 12px;
+      border: 1px solid rgba(123, 210, 251, 0.22);
+      filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.65));
+    }
+    .transparent-stage__info h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #eef7fb; margin-bottom: 8px; }
+    .transparent-stage__info p { font-size: 14px; color: var(--home-muted); margin-bottom: 12px; }
+
+    .article-cover {
+      display: block;
+      width: min(100%, 740px);
+      height: auto;
+      object-fit: contain;
+      border-radius: 18px;
+      border: 1px solid var(--sb-border);
+      margin: 18px auto 34px;
+      background: #04111a;
+    }
+
+    .article-layout { display: grid; grid-template-columns: 1.72fr 1fr; gap: 32px; align-items: start; }
+    .prose-box { background: var(--sb-card); border: 1px solid var(--sb-border); border-radius: 16px; padding: 26px 28px; margin-bottom: 22px; }
+    .prose-box h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; line-height: 1.3; color: #eef7fb; margin-bottom: 10px; }
+    .prose-box p { color: #c7d9e6; font-size: 14.8px; }
+    .scenario-callout {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 10px;
+      background: #071923;
+      border-left: 3px solid var(--home-accent);
+      font-size: 13.8px;
+      color: #d9ecf7;
+    }
+    .scenario-callout strong { color: var(--home-accent); }
+
+    .usecase-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+    .usecase-fig {
+      background: var(--sb-box);
+      border: 1px solid rgba(145, 197, 223, 0.22);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.22s ease, transform 0.22s ease;
+    }
+    .usecase-fig:hover { border-color: var(--home-accent); transform: translateY(-3px); }
+    .usecase-fig__media { position: relative; background: #04111a; overflow: hidden; }
+    .usecase-fig img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; display: block; background: #04111a; }
+    .subblog-pill {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(4, 16, 25, 0.88);
+      border: 1px solid rgba(123, 210, 251, 0.5);
+      color: var(--home-accent);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .usecase-fig figcaption { padding: 15px; display: flex; flex-direction: column; flex: 1; }
+    .usecase-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; text-transform: uppercase; color: var(--home-accent); letter-spacing: 0.06em; display: block; margin-bottom: 5px; }
+    .usecase-fig h4 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; color: #eef7fb; margin-bottom: 6px; }
+    .usecase-fig p { font-size: 12.8px; color: var(--home-muted); line-height: 1.5; flex: 1; }
+    .open-subblog-link {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--theme-line);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--home-accent);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .side-panel {
+      background: radial-gradient(ellipse at 85% 0%, #163749, #081b27 65%);
+      border: 1px solid #416478;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .side-panel.sticky { position: sticky; top: 96px; }
+    .side-panel h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; color: #eef7fb; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+    .spec-row { background: var(--sb-box); border: 1px solid rgba(145, 197, 223, 0.16); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+    .spec-row span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; text-transform: uppercase; color: var(--sb-accent); }
+    .spec-row strong { font-size: 13.5px; color: #eef7fb; font-weight: 600; }
+    .cta-primary { display: block; width: 100%; text-align: center; background: var(--btn-primary); color: #06131c; font-weight: 700; font-size: 13.5px; padding: 12px 16px; border-radius: 10px; margin-top: 14px; }
+    .cta-secondary { display: block; width: 100%; text-align: center; background: transparent; color: var(--home-accent); border: 1px solid rgba(123, 210, 251, 0.4); font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 10px; margin-top: 8px; }
+
+    .faq-item { background: var(--sb-box); border: 1px solid rgba(145, 197, 223, 0.18); border-radius: 12px; padding: 16px; margin-bottom: 10px; }
+    .faq-item h4 { font-size: 15px; color: #eef7fb; margin-bottom: 6px; }
+    .faq-item p { font-size: 13.8px; color: var(--home-muted); }
+
+    .subblog-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 9, 15, 0.9);
+      backdrop-filter: blur(8px);
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .subblog-modal.open { display: flex; }
+    .subblog-dialog {
+      max-width: 880px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #081a26;
+      border: 1px solid #4d7b94;
+      border-radius: 18px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.75);
+    }
+    .subblog-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: #06141ef5;
+      border-bottom: 1px solid var(--theme-line);
+      padding: 14px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .subblog-hero { width: 100%; max-height: 440px; height: auto; object-fit: contain; display: block; background: #041019; }
+    .subblog-body { padding: 24px 28px 28px; }
+    .subblog-body h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; color: #eef7fb; margin: 8px 0 6px; }
+    .subblog-body h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14.5px; color: var(--home-accent); margin: 18px 0 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .subblog-body p { color: #cce0ed; font-size: 14.5px; }
+    .subblog-footer {
+      border-top: 1px solid var(--theme-line);
+      padding: 16px 28px;
+      background: #05121b;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-close {
+      background: #0b202e;
+      color: var(--theme-ink);
+      border: 1px solid var(--sb-border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-close:hover { border-color: var(--home-accent); color: var(--home-accent); }
+    .btn-accent {
+      background: var(--btn-primary);
+      color: #06131c;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .sb-footer { border-top: 1px solid var(--theme-line); padding: 28px 0; background: #041019; }
+    .sb-footer__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; color: var(--home-muted); }
+    .sb-footer strong { font-family: 'Plus Jakarta Sans', sans-serif; letter-spacing: 0.16em; color: #eef7fb; }
+
+    .hidden { display: none !important; }
+    @media (max-width: 920px) {
+      .sb-featured, .transparent-stage, .article-layout, .usecase-grid { grid-template-columns: 1fr; }
+      .side-panel.sticky { position: static; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="home-container site-header__inner">
+      <a href="#top" onclick="showIndex(); return false;" class="site-brand">
+        <img src="/assets/blogs/reference/home_logo.webp" alt="SAFSHIKAN" />
+        <span>SAFSHIKAN</span>
+      </a>
+      <div class="site-header__actions">
+        <a href="https://safshikan.com/#contact" target="_blank" rel="noopener" class="home-button--outline">Get in touch ↗</a>
+        <button class="mobile-menu-toggle" aria-label="Open navigation" onclick="document.getElementById('nav-drawer').classList.add('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-drawer" id="nav-drawer" onclick="this.classList.remove('open')">
+    <div class="nav-drawer__panel" onclick="event.stopPropagation()">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <span class="font-mono" style="font-size:11px;letter-spacing:0.15em;color:var(--sb-accent);">NAVIGATION</span>
+        <button class="btn-close" onclick="document.getElementById('nav-drawer').classList.remove('open')">✕</button>
+      </div>
+      <a href="https://safshikan.com/#home" target="_blank" rel="noopener">Home</a>
+      <a href="https://safshikan.com/#platforms" target="_blank" rel="noopener">Drones</a>
+      <a href="https://safshikan.com/#capabilities" target="_blank" rel="noopener">Solutions</a>
+      <a href="https://safshikan.com/#about" target="_blank" rel="noopener">About</a>
+      <a href="#top" class="current" onclick="showIndex(); document.getElementById('nav-drawer').classList.remove('open'); return false;">Blogs</a>
+      <a href="https://safshikan.com/#contact" target="_blank" rel="noopener">Contact</a>
+      <a href="https://agron.safshikan.com/" target="_blank" rel="noopener" style="color:#6ee7b7;">AGRON Agriculture ↗</a>
+    </div>
+  </div>
+
+  <section class="sb-hero hidden" id="hero-banner">
+    <div class="home-container sb-hero-inner">
+      <span class="sb-eyebrow">SAFSHIKAN / JOURNAL</span>
+      <h1>Ideas that move technology forward.</h1>
+      <p>Operational briefings, verified specifications, and real-world deployment scenarios across law enforcement, Safe City surveillance, critical infrastructure, and disaster response.</p>
+    </div>
+  </section>
+
+  <main class="home-container">
+    <section id="view-journal" class="hidden">
+      <div class="section-head">
+        <h2>Latest articles</h2>
+        <span class="badge-meta">1 published article</span>
+      </div>
+      <div id="featured-slot"></div>
+    </section>
+
+    <section id="view-article" class="article-wrap"></section>
+  </main>
+
+  <footer class="sb-footer">
+    <div class="home-container sb-footer__row">
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+        <a href="https://safshikan.com/#home" target="_blank" rel="noopener"><strong>SAFSHIKAN</strong></a>
+        <span>Built for what’s next.</span>
+      </div>
+      <a href="https://safshikan.com/#contact" target="_blank" rel="noopener" style="color:var(--home-accent);font-weight:600;">Get in touch ↗</a>
+    </div>
+  </footer>
+
+  <div class="subblog-modal" id="subblog-modal" onclick="closeSubBlog()">
+    <div class="subblog-dialog" onclick="event.stopPropagation()">
+      <div class="subblog-topbar">
+        <span class="badge-cat" id="sb-counter">SUB-BLOG 01 OF 06</span>
+        <button class="btn-close" onclick="closeSubBlog()">Close ✕</button>
+      </div>
+      <img id="sb-img" class="subblog-hero" src="" alt="" />
+      <div class="subblog-body">
+        <span class="usecase-tag" id="sb-tag"></span>
+        <h2 id="sb-title"></h2>
+        <p id="sb-subtitle" style="color:var(--sb-accent);font-weight:600;margin-bottom:14px;"></p>
+
+        <h3>Operational Overview</h3>
+        <p id="sb-overview"></p>
+
+        <div class="scenario-callout" style="margin-top:16px;">
+          <strong>Real-World Scenario: </strong><span id="sb-scenario"></span>
+        </div>
+
+        <h3>Active Hardware &amp; Sensors</h3>
+        <div class="chip-list" id="sb-hardware"></div>
+
+        <h3>Relevant Nations &amp; Departments</h3>
+        <div class="chip-list" id="sb-nations"></div>
+        <div class="chip-list" id="sb-depts"></div>
+
+        <h3>Expected Tactical Outcome</h3>
+        <p id="sb-outcome"></p>
+      </div>
+      <div class="subblog-footer">
+        <div style="display:flex;gap:8px;">
+          <button class="btn-close" onclick="stepSubBlog(-1)">← Previous Use Case</button>
+          <button class="btn-close" onclick="stepSubBlog(1)">Next Use Case →</button>
+        </div>
+        <a href="https://safshikan.com/#contact" target="_blank" rel="noopener" class="btn-accent">Request Capability Brief ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script id="safshikan-blogs-data" type="application/json">
+[
+  {
+    "slug": "sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance",
+    "droneName": "Sentinel Vigilance Pro",
+    "kicker": "Police-Grade Surveillance & Crowd Control Drone",
+    "title": "Sentinel Vigilance Pro: Law Enforcement, Crowd Inspection, and Thermal Surveillance Drone",
+    "excerpt": "Purpose-built crowd inspection surveillance drone combining a 48MP/4K zoom optical feed, 640x480 thermal crowd density analysis, public announcement speaker, 1,200m laser rangefinder, 60-min endurance, and 4G/LTE geo-tagged telemetry.",
+    "category": "Crowd Monitoring & Public Safety",
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "readTime": "10 min read",
+    "author": {
+      "name": "Safshikan Engineering & Research Desk",
+      "role": "NASTP Alpha 16, Rawalpindi"
+    },
+    "coverImage": "/assets/blogs/usecases/sentinel-vigilance-pro-crowd-control-infographic.jpg",
+    "transparentImage": "/assets/blogs/usecases/new.jpg",
+    "targetNations": [
+      "Pakistan",
+      "UAE & Saudi Arabia",
+      "Qatar, Oman & Kuwait",
+      "Turkey",
+      "Bangladesh & Sri Lanka",
+      "Central Asia",
+      "UN Peacekeeping & African Missions"
+    ],
+    "targetDepartments": [
+      "Safe City Authorities (PSCA / Islamabad Safe City)",
+      "Provincial Police & Riot Control",
+      "Rangers, Frontier Corps & Border Guards",
+      "Airport Security Force (ASF) & Port Authorities",
+      "NDMA / PDMA, Civil Defense & Rescue 1122",
+      "Oil, Gas & Refinery Security Directorates",
+      "Stadium & Mega-Event Safety Commands"
+    ],
+    "industries": [
+      "Crowd Control & Protest Overwatch",
+      "Stadiums & Mega-Event Safety",
+      "Safe City & VIP Convoy Security",
+      "Seaport, Border & SAR Broadcast"
+    ],
+    "specs": [
+      {
+        "label": "Optical Camera",
+        "value": "48MP / 4K Live Feed (11x Optical / 165x Hybrid)"
+      },
+      {
+        "label": "Thermal Imaging",
+        "value": "640x480 Thermal Zoom (Crowd Density View)"
+      },
+      {
+        "label": "Public Address",
+        "value": "Integrated High-Output Horn Speaker"
+      },
+      {
+        "label": "Edge AI & Laser",
+        "value": "10T AI Target Tracking + 1,200m Rangefinder"
+      },
+      {
+        "label": "Telemetry & Link",
+        "value": "4G/LTE Live Telemetry · 15km+ HD · 30 km Reach"
+      },
+      {
+        "label": "Endurance & Frame",
+        "value": "60 mins (no load) / 45 mins (5 kg) · Carbon Fiber"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "1. Inside SENTINEL CONTROL: 3-Screen Police Crowd Monitoring Drone Workflow",
+        "body": "Operating as a complete networked command system rather than a standalone drone, Sentinel Vigilance Pro synchronizes three live screens: Screen 1 (SENTINEL CONTROL) runs Live Feed, Drone Control, Mission Plan, Public Address, Record, and GPS map telemetry; Screen 2 streams a 4K live drone feed law enforcement dispatchers pair with AI bounding-box Target Tracking; Screen 3 merges Thermal View with real-time Crowd Analysis metrics (Crowd Density, Movement, and Risk Level).",
+        "scenario": "Real-World Scenario: During major civic marches along Islamabad or Lahore arteries, Safe City dispatchers spot Crowd Density shifting from Medium to High three blocks ahead of police shield lines and reroute ambulances around bottlenecks before gridlock occurs.",
+        "nations": [
+          "Pakistan",
+          "UAE",
+          "Saudi Arabia",
+          "Turkey"
+        ],
+        "departments": [
+          "Safe City Authorities (PSCA / Islamabad Safe City)",
+          "Metropolitan Police Command Rooms"
+        ]
+      },
+      {
+        "heading": "2. Protest, Rally & Civil Unrest Overwatch (Non-Escalatory Policing)",
+        "body": "Built as a dedicated crowd inspection surveillance drone, Sentinel Vigilance Pro uses 11x optical / 165x hybrid zoom, Geo-Tagging & Recording, and its downward speaker to oversee dense protests from standoff altitude without advancing riot squads blindly into peaceful participants.",
+        "scenario": "Real-World Scenario: When isolated agitators throw projectiles inside a 10,000-person rally, AI target tracking locks onto those individuals for selective ground detention while the aerial speaker broadcasts calm, legally logged dispersal corridors.",
+        "nations": [
+          "Pakistan",
+          "Bangladesh",
+          "Sri Lanka",
+          "UN Missions"
+        ],
+        "departments": [
+          "Riot & Crowd Control Police",
+          "Rangers / Paramilitary Wings",
+          "Diplomatic Zone Security"
+        ]
+      },
+      {
+        "heading": "3. Stadiums, Concerts & Religious Mega-Gatherings (Stampede Prevention)",
+        "body": "Combining crowd density thermal analysis UAV scanning with live aerial voice guidance prevents dangerous crush bottlenecks at stadium turnstiles, bridges, and unlit parking exits.",
+        "scenario": "Real-World Scenario: After a 35,000-spectator cricket match at Gaddafi Stadium or during large religious gatherings and GCC mega-events, 640x480 thermal imaging flags crowd compression behind unlit gates and broadcasts instant speaker instructions redirecting pedestrians to open auxiliary exits.",
+        "nations": [
+          "Pakistan",
+          "Saudi Arabia",
+          "UAE",
+          "Qatar"
+        ],
+        "departments": [
+          "Mega-Event & Hajj/Umrah Security",
+          "Stadium Safety Commands",
+          "Civil Defense"
+        ]
+      },
+      {
+        "heading": "4. Urban Highways, VIP Convoys & Safe City Night Surveillance UAV",
+        "body": "Flying as a Safe City night surveillance UAV over 4G/LTE telemetry and 15km+ HD transmission for up to 60 minutes per flight, the aircraft relays pinpoint coordinates from its 1,200m laser rangefinder straight to patrol cars below.",
+        "scenario": "Real-World Scenario: Ahead of diplomatic VIP motorcades along rain-slicked expressways or highway toll plazas at night, Sentinel Vigilance Pro sweeps overpasses and rooftop blind spots, alerting escort commanders minutes before the convoy arrives.",
+        "nations": [
+          "Pakistan",
+          "UAE",
+          "Kuwait",
+          "Oman",
+          "Central Asia"
+        ],
+        "departments": [
+          "VIP Motorcade Protection",
+          "Motorway & Traffic Police",
+          "Safe City Night Patrol"
+        ]
+      },
+      {
+        "heading": "5. Seaports, Refineries, Borders & Disaster Search-and-Rescue (SAR)",
+        "body": "Across a 30 km reach in an all-weather carbon frame, this drone with thermal camera and speaker secures maritime terminals, detects nocturnal border intruders or wildfires, and acts as a public announcement police drone Pakistan and regional rescue teams deploy during disasters.",
+        "scenario": "Real-World Scenario: At Karachi Port / Port Qasim LNG terminals or during monsoon flash floods in Punjab and Sindh, thermal zoom locates perimeter intruders or stranded families on dark rooftops while the horn speaker guides rescue boats directly to their GPS coordinates.",
+        "nations": [
+          "Pakistan",
+          "GCC Coastal States",
+          "Bangladesh",
+          "Central Asia"
+        ],
+        "departments": [
+          "Port Authorities & Coast Guards",
+          "Oil & Gas Security",
+          "Frontier Corps / Border Guards",
+          "NDMA / PDMA & Rescue 1122"
+        ]
+      },
+      {
+        "heading": "6. Multi-Shift Persistent Overwatch via Hot-Swap Battery Bay",
+        "body": "Extended national parades, election polling security, and disaster emergencies run 6 to 12 hours continuously. Sentinel Vigilance Pro's quick-release slide-in battery bay lets ground crews swap power packs in seconds with zero prolonged blind windows.",
+        "scenario": "Real-World Scenario: Two alternating teams operating from a mobile police van sustain uninterrupted 4K and thermal coverage over a 10-hour public event by hot-swapping battery packs between overlapping sorties.",
+        "nations": [
+          "Pakistan",
+          "Middle East & Africa",
+          "South Asia"
+        ],
+        "departments": [
+          "Election Security Task Forces",
+          "Municipal Emergency Operations",
+          "Civil Defense Corps"
+        ]
+      }
+    ],
+    "useCaseImages": [
+      {
+        "src": "/assets/blogs/usecases/sentinel-vigilance-pro-crowd-control-infographic.jpg",
+        "tag": "Sub-Blog 01 · Protest & Command Desk",
+        "title": "Sentinel Vigilance Pro & SENTINEL CONTROL 3-Screen Command",
+        "caption": "End-to-end law enforcement workflow uniting downward HD/Thermal zoom optics, Public Announcement speaker, 4K target tracking, and live Crowd Density analysis.",
+        "subBlog": {
+          "subtitle": "How 3-Screen Telemetry, 4K Target Tracking & Aerial Speakers De-Escalate Urban Protests",
+          "overview": "Traditional riot policing forces commanders to rely on delayed radio calls from officers standing inside dense crowds. Sentinel Vigilance Pro puts an elevated command eye 80-150 meters overhead, feeding three synchronized displays inside the mobile command post: tactical map control, 4K bounding-box target tracking, and live thermal crowd risk scoring.",
+          "scenario": "During a tense city-center demonstration, Crowd Analysis flags density moving from Medium to High near an intersection choke point while one vehicle attempts to breach a barrier. Dispatchers lock Target Tracking onto the vehicle, record geo-tagged 4K evidence, and broadcast a clear Public Address reroute advisory—clearing the junction before clashes erupt.",
+          "activeHardware": [
+            "48MP / 4K Optical Zoom",
+            "640x480 Thermal View",
+            "10T AI Crowd Analysis",
+            "Public Announcement Speaker",
+            "4G/LTE Geo-Tagging"
+          ],
+          "nations": [
+            "Pakistan",
+            "UAE",
+            "Saudi Arabia",
+            "Turkey",
+            "Bangladesh"
+          ],
+          "departments": [
+            "Safe City Authorities (PSCA / Islamabad Safe City)",
+            "Police Riot Control",
+            "Rangers / Interior Ministries"
+          ],
+          "outcome": "Faster bottleneck intervention, selective suspect identification without mass confrontation, and court-ready GPS-stamped video logs."
+        }
+      },
+      {
+        "src": "/assets/blogs/usecases/sentinel-urban-highway-night-security.jpg",
+        "tag": "Sub-Blog 02 · Stadiums & Night Highways",
+        "title": "Night Stadium Egress & Highway Perimeter Overwatch",
+        "caption": "All-weather carbon airframe monitoring floodlit stadium exits, traffic choke points, and VIP corridors in rain with dual thermal/optical sensors.",
+        "subBlog": {
+          "subtitle": "Preventing Post-Match Crowd Crushes & Securing Expressways in Night Rain",
+          "overview": "Mega-stadium exits and highway interchanges concentrate tens of thousands of people and vehicles into narrow corridors within 20 minutes. Rain, headlight glare, and unlit approach roads blind standard optical cameras—making dual thermal/4K aerial patrol critical.",
+          "scenario": "Following a night cricket international or concert, Sentinel Vigilance Pro orbits above stadium approach bridges in light rain. Thermal imaging reveals rapid pedestrian compression outside Gate 4 caused by a stalled bus. Operators trigger the megaphone to direct fans toward Gate 6 while the 1,200m laser rangefinder drops exact coordinates to traffic police units.",
+          "activeHardware": [
+            "All-Weather Carbon Airframe",
+            "640x480 Thermal Zoom",
+            "1,200m Laser Rangefinder",
+            "15km+ HD Video Link",
+            "Horn Speaker"
+          ],
+          "nations": [
+            "Pakistan",
+            "Saudi Arabia",
+            "Qatar",
+            "UAE",
+            "Sri Lanka"
+          ],
+          "departments": [
+            "Stadium & Event Security Commands",
+            "Motorway & Traffic Police",
+            "VIP Escort Protection Units"
+          ],
+          "outcome": "Zero-blind-spot night corridor visibility, proactive stampede prevention, and rapid VIP route clearance."
+        }
+      },
+      {
+        "src": "/assets/blogs/usecases/sentinel-seaport-industrial-patrol.jpg",
+        "tag": "Sub-Blog 03 · Seaports & Energy Sites",
+        "title": "Maritime Terminal & Refinery Thermal Perimeter Sweep",
+        "caption": "30 km operational reach and thermal zoom scanning kilometers of dockside berths, fence lines, and petrochemical tank farms after dusk.",
+        "subBlog": {
+          "subtitle": "30 km Critical Infrastructure & Port Intrusion Defense After Dark",
+          "overview": "Seaports, LNG terminals, and oil refineries stretch across miles of coastline and industrial fencing where foot patrols cannot cover every blind dock or pipeline junction simultaneously. Sentinel Vigilance Pro bridges physical security gaps with long-range 4G/RF telemetry and thermal night detection.",
+          "scenario": "During a blue-hour shift at a maritime container terminal, thermal sweep detects an unlit small craft approaching an off-limits fuel jetty 4 km down the channel. Within seconds, the remote security operator zooms in with 11x/165x optics, records geo-tagged video, projects a verbal warning via speaker, and vectors port patrol boats onto the exact target.",
+          "activeHardware": [
+            "30 km Operational Reach",
+            "11x Optical / 165x Hybrid Zoom",
+            "640x480 Thermal Sensor",
+            "4G Global Telemetry",
+            "Loudspeaker Deterrence"
+          ],
+          "nations": [
+            "Pakistan",
+            "UAE",
+            "Oman",
+            "Saudi Arabia",
+            "Kuwait"
+          ],
+          "departments": [
+            "Port & Maritime Security Authorities",
+            "Coast Guards",
+            "Oil, Gas & Refinery Security Directorates"
+          ],
+          "outcome": "Immediate night intrusion detection across multi-kilometer coastal and energy perimeters from a single launch pad."
+        }
+      },
+      {
+        "src": "/assets/blogs/reference/sentinel_card.webp",
+        "tag": "Sub-Blog 04 · Borders & Disaster SAR",
+        "title": "High-Endurance Border Corridor & Rescue Overwatch",
+        "caption": "Official Safshikan hero scene showing 45-60 minute sustained loiter over rugged mountain passes for border patrol and thermal search-and-rescue.",
+        "subBlog": {
+          "subtitle": "60-Minute Mountain Border Patrols, Wildfire Watch & Flood Rescue Broadcasts",
+          "overview": "Mountain borders, forested valleys, and monsoon flood plains degrade ground mobility and knock out terrestrial radio towers. Sentinel Vigilance Pro pairs 45-60 minutes of endurance with dual-mode 15km+ HD / 4G links to scan vast terrain quickly.",
+          "scenario": "After a flash flood isolates villages in northern or riverine districts, Rescue 1122 and PDMA teams launch Sentinel Vigilance Pro across a 12 km valley corridor. Its thermal camera spots family heat signatures on submerged roofs after dusk, while the onboard Public Address speaker broadcasts life-saving boat staging instructions before batteries drop below 40%.",
+          "activeHardware": [
+            "60-Min Endurance (45-Min Full Load)",
+            "Thermal Survivor Detection",
+            "Public Address Broadcast",
+            "15km+ HD Direct Link"
+          ],
+          "nations": [
+            "Pakistan",
+            "Turkey",
+            "Central Asia",
+            "Bangladesh",
+            "UN Peacekeeping"
+          ],
+          "departments": [
+            "Frontier Corps / Rangers / Border Guards",
+            "NDMA / PDMA",
+            "Rescue 1122 & Civil Defense"
+          ],
+          "outcome": "2x-3x longer search coverage per sortie than typical commercial quadcopters, accelerating survivor location and border deterrence."
+        }
+      },
+      {
+        "src": "/assets/blogs/reference/sentinel_8.png",
+        "tag": "Sub-Blog 05 · Optics Engineering",
+        "title": "Stabilized EO/Thermal Gimbal & Carbon Landing Skids",
+        "caption": "Close-up of the multi-lens optical/thermal gimbal engineered for long-range crowd inspection and night target tracking.",
+        "subBlog": {
+          "subtitle": "Why Dual 4K Optical + 640x480 Thermal Fusion Beats Single-Camera Drones",
+          "overview": "A zoom lens alone fails in pitch darkness, tear gas, or smoke; a thermal camera alone cannot read license plates, uniform badges, or placard text. Sentinel Vigilance Pro's stabilized under-slung multi-sensor pod fuses both capabilities inside a single shock-damped gimbal.",
+          "scenario": "During an evening industrial fire or night protest with dense smoke plumes, operators keep the thermal channel open to track crowd movement and firefighter positions behind the smoke, while snapping to 4K 11x/165x optical zoom on clear corridors to identify vehicle plates and access gates.",
+          "activeHardware": [
+            "48MP / 4K Optical Sensor",
+            "11x Optical / 165x Hybrid Zoom",
+            "640x480 Uncooled Thermal Core",
+            "3-Axis Stabilized Carbon Mount"
+          ],
+          "nations": [
+            "Pakistan",
+            "GCC",
+            "South Asia",
+            "Export Law Enforcement Partners"
+          ],
+          "departments": [
+            "Police Technical Wings",
+            "Fire & Hazmat Incident Command",
+            "Forensic & Intelligence Units"
+          ],
+          "outcome": "Uninterrupted day/night target clarity from safe standoff distance without flying dangerously low over people."
+        }
+      },
+      {
+        "src": "/assets/blogs/reference/sentinel_5.png",
+        "tag": "Sub-Blog 06 · Continuous Ops",
+        "title": "Hot-Swap Slide-In Battery Bay for Multi-Shift Patrols",
+        "caption": "Quick-release modular power architecture enabling rapid turnaround between prolonged crowd-control and event security sorties.",
+        "subBlog": {
+          "subtitle": "Sustaining 12-Hour National Events & Emergencies With Zero Blind Windows",
+          "overview": "Public safety incidents do not end after one battery cycle. National parades, multi-day religious pilgrimages, election polling security, and extended border standoffs require continuous aerial uptime across entire shifts.",
+          "scenario": "Stationed beside a mobile command vehicle during a 10-hour city rally, flight crew A lands Sentinel Vigilance Pro at 25% reserve, slides out the smart power cartridge in seconds, locks in a fresh charged pack, and relaunches while a generator bank recharges spent packs—maintaining near-continuous live telemetry.",
+          "activeHardware": [
+            "Slide-In Quick-Lock Battery Bay",
+            "60-Min Max Flight Time",
+            "5 kg Modular Payload Margin",
+            "Field-Ready Carbon Chassis"
+          ],
+          "nations": [
+            "Pakistan",
+            "Saudi Arabia",
+            "UAE",
+            "South & Central Asia"
+          ],
+          "departments": [
+            "Election & National Parade Task Forces",
+            "Safe City Mobile Command Vans",
+            "Disaster Response Units"
+          ],
+          "outcome": "Rapid sub-minute turnarounds on scene, reducing fleet count needed for round-the-clock overwatch."
+        }
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How does Sentinel Vigilance Pro combine visual and thermal crowd surveillance?",
+        "a": "It pairs a 48MP/4K optical zoom camera (11x optical / 165x hybrid) with a 640x480 thermal zoom sensor, feeding both streams simultaneously into the SENTINEL CONTROL console for automated target tracking and crowd density analysis."
+      },
+      {
+        "q": "Can the onboard speaker be heard over noisy crowds or traffic?",
+        "a": "Yes. As a purpose-built drone with thermal camera and speaker, its high-output downward Public Announcement horn projects live operator voice commands or pre-recorded advisories clearly from safe standoff altitude."
+      },
+      {
+        "q": "Which nations and government departments can deploy Sentinel Vigilance Pro?",
+        "a": "Designed for Pakistan (Safe City Authorities, Provincial Police, Rangers/FC, ASF, Port Authorities, NDMA/PDMA, Rescue 1122) as well as allied GCC, Middle Eastern, South/Central Asian, and UN peacekeeping police, border, civil defense, and critical-infrastructure agencies subject to export/EUC compliance."
+      },
+      {
+        "q": "How long can it monitor an event or incident?",
+        "a": "Up to 45 minutes carrying its full 5 kg mission payload, and up to 60 minutes in endurance configuration—with a quick-swap slide-in battery bay for continuous multi-sortie rotation."
+      }
+    ],
+    "seo": {
+      "metaTitle": "Sentinel Vigilance Pro: Crowd & Thermal Drone | SAFSHIKAN",
+      "metaDescription": "Explore Sentinel Vigilance Pro by Safshikan: 4K target tracking, 640x480 thermal crowd analysis, public announcement speaker, 60-min flight & 4G telemetry.",
+      "canonical": "https://www.safshikan.com/blogs/sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance",
+      "keywords": [
+        "Sentinel Vigilance Pro",
+        "crowd inspection surveillance drone",
+        "police crowd monitoring drone",
+        "drone with thermal camera and speaker",
+        "crowd density thermal analysis UAV",
+        "4K live drone feed law enforcement",
+        "public announcement police drone Pakistan",
+        "Safe City night surveillance UAV"
+      ]
+    }
+  }
+]
+  </script>
+
+  <script>
+    const blogs = JSON.parse(document.getElementById('safshikan-blogs-data').textContent);
+    const post = blogs[0];
+    let activeSubIdx = 0;
+
+    function injectJsonLd(p) {
+      const prev = document.getElementById('dynamic-jsonld');
+      if (prev) prev.remove();
+      const script = document.createElement('script');
+      script.id = 'dynamic-jsonld';
+      script.type = 'application/ld+json';
+      script.textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "headline": p.title,
+            "description": p.seo.metaDescription,
+            "datePublished": p.publishedAt,
+            "author": { "@type": "Organization", "name": "Safshikan Aerospace & Defense Systems", "url": "https://safshikan.com/" },
+            "publisher": { "@type": "Organization", "name": "SAFSHIKAN" },
+            "mainEntityOfPage": p.seo.canonical,
+            "keywords": p.seo.keywords.join(", ")
+          },
+          {
+            "@type": "Product",
+            "name": p.droneName,
+            "category": p.kicker,
+            "brand": { "@type": "Brand", "name": "SAFSHIKAN" },
+            "description": p.excerpt
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": p.faqs.map(f => ({
+              "@type": "Question",
+              "name": f.q,
+              "acceptedAnswer": { "@type": "Answer", "text": f.a }
+            }))
+          }
+        ]
+      });
+      document.head.appendChild(script);
+    }
+
+    function showIndex() {
+      document.getElementById('hero-banner').classList.remove('hidden');
+      document.getElementById('view-journal').classList.remove('hidden');
+      document.getElementById('view-article').classList.add('hidden');
+      document.getElementById('featured-slot').innerHTML = `
+        <article class="sb-featured" onclick="showArticle()">
+          <div class="sb-featured__media">
+            <img src="${post.coverImage}" alt="${post.droneName}" />
+          </div>
+          <div class="sb-featured__body">
+            <div class="badge-row">
+              <span class="badge-cat">Featured · ${post.category}</span>
+              <span class="badge-meta">${post.publishedAt} · ${post.readTime}</span>
+            </div>
+            <h3>${post.title}</h3>
+            <p>${post.excerpt}</p>
+            <div class="chip-list">${post.industries.map(i => `<span class="chip">${i}</span>`).join('')}</div>
+            <div style="margin-top:8px;font-size:13px;font-weight:600;color:var(--home-accent);">Open Full Blog &amp; 6 Interactive Sub-Blogs →</div>
+          </div>
+        </article>
+      `;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showArticle() {
+      document.getElementById('hero-banner').classList.add('hidden');
+      document.getElementById('view-journal').classList.add('hidden');
+      const view = document.getElementById('view-article');
+      view.classList.remove('hidden');
+      view.innerHTML = `
+        <div class="top-bar-actions">
+          <button class="back-btn" onclick="showIndex()">← Journal Overview</button>
+          <span class="badge-meta">${post.useCaseImages.length} Interactive Use-Case Sub-Blogs Inside · Click Any Picture Below</span>
+        </div>
+
+        <div class="article-header">
+          <div class="badge-row">
+            <span class="badge-cat">${post.category}</span>
+            <span class="badge-meta">${post.kicker} · ${post.publishedAt} · ${post.readTime}</span>
+          </div>
+          <h1>${post.title}</h1>
+          <p style="color:var(--home-muted);font-size:16px;max-width:900px;">${post.excerpt}</p>
+        </div>
+
+        <img class="article-cover" src="${post.coverImage}" alt="${post.droneName} SENTINEL CONTROL operational overview" />
+
+        <div class="transparent-stage">
+          <div class="transparent-stage__img">
+            <img src="${post.transparentImage}" alt="${post.droneName} transparent airframe" />
+          </div>
+          <div class="transparent-stage__info">
+            <span class="sb-eyebrow" style="margin-bottom:6px;">PLATFORM ARCHITECTURE · TRANSPARENT AIRFRAME VIEW</span>
+            <h2>${post.droneName}: Rugged All-Weather Carbon Security Platform</h2>
+            <p>Engineered for non-escalatory law enforcement, stampede prevention, VIP route sweeps, and 30 km perimeter surveillance—integrating dual 4K/thermal optics, 10T edge AI, and a downward horn speaker.</p>
+            <div class="chip-list">
+              <span class="chip">48MP / 4K (11x–165x Zoom)</span>
+              <span class="chip">640x480 Thermal Camera</span>
+              <span class="chip">Public Announcement Speaker</span>
+              <span class="chip">1,200m Laser Rangefinder</span>
+              <span class="chip">60-Min Flight Endurance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="article-layout">
+          <div>
+            ${post.sections.map(s => `
+              <div class="prose-box">
+                <h2>${s.heading}</h2>
+                <p>${s.body}</p>
+                <div class="scenario-callout">
+                  <strong>${s.scenario.split(':')[0]}:</strong>${s.scenario.split(':').slice(1).join(':')}
+                </div>
+                <div class="chip-list" style="margin-top:12px;">
+                  ${s.nations.map(n => `<span class="chip nation">${n}</span>`).join('')}
+                  ${s.departments.map(d => `<span class="chip dept">${d}</span>`).join('')}
+                </div>
+              </div>
+            `).join('')}
+
+            <div class="prose-box">
+              <h2>Target Nations &amp; Deploying Government Departments</h2>
+              <p style="margin-bottom:12px;">Sentinel Vigilance Pro is built for verified public-safety, defense, and critical-infrastructure agencies across regional and international export jurisdictions (subject to End-User Certificate &amp; export approval):</p>
+              <div class="chip-list" style="margin-bottom:10px;">
+                ${post.targetNations.map(n => `<span class="chip nation">Nation: ${n}</span>`).join('')}
+              </div>
+              <div class="chip-list">
+                ${post.targetDepartments.map(d => `<span class="chip dept">Dept: ${d}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="prose-box">
+              <h2>Multi-Industry Use-Case Gallery (Click Any Picture to Open Its Mini Sub-Blog)</h2>
+              <p style="margin-bottom:4px;">Each card below opens a dedicated mini explanatory sub-blog popup detailing the real-world scenario, active sensors, and deploying departments.</p>
+              <div class="usecase-grid">
+                ${post.useCaseImages.map((img, idx) => `
+                  <figure class="usecase-fig" onclick="openSubBlog(${idx})">
+                    <div class="usecase-fig__media">
+                      <img src="${img.src}" alt="${img.title}" loading="lazy" />
+                      <span class="subblog-pill">MINI SUB-BLOG · 0${idx + 1}</span>
+                    </div>
+                    <figcaption>
+                      <span class="usecase-tag">${img.tag}</span>
+                      <h4>${img.title}</h4>
+                      <p>${img.caption}</p>
+                      <div class="open-subblog-link">
+                        <span>Read Mini Explanation</span>
+                        <span>Open Popup →</span>
+                      </div>
+                    </figcaption>
+                  </figure>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="prose-box">
+              <h2>Frequently Asked Questions (Procurement &amp; Operations)</h2>
+              ${post.faqs.map(f => `
+                <div class="faq-item">
+                  <h4>${f.q}</h4>
+                  <p>${f.a}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <aside>
+            <div class="side-panel sticky">
+              <h3><span>${post.droneName}</span><span class="badge-meta">SPECS</span></h3>
+              ${post.specs.map(sp => `
+                <div class="spec-row">
+                  <span>${sp.label}</span>
+                  <strong>${sp.value}</strong>
+                </div>
+              `).join('')}
+              <a href="https://safshikan.com/#contact" target="_blank" rel="noopener" class="cta-primary">Request Technical Data Sheet (TDS)</a>
+              <a href="https://wa.me/923213630768" target="_blank" rel="noopener" class="cta-secondary">WhatsApp Engineering: +92 321 3630768</a>
+              <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--theme-line);">
+                <span class="font-mono" style="font-size:10.5px;color:var(--sb-accent);text-transform:uppercase;">SEO Keyword Targets</span>
+                <div class="chip-list">${post.seo.keywords.map(k => `<span class="chip">${k}</span>`).join('')}</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      `;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openSubBlog(idx) {
+      activeSubIdx = (idx + post.useCaseImages.length) % post.useCaseImages.length;
+      const item = post.useCaseImages[activeSubIdx];
+      const sb = item.subBlog;
+      document.getElementById('sb-counter').textContent = `MINI SUB-BLOG 0${activeSubIdx + 1} OF 0${post.useCaseImages.length}`;
+      document.getElementById('sb-img').src = item.src;
+      document.getElementById('sb-img').alt = item.title;
+      document.getElementById('sb-tag').textContent = item.tag;
+      document.getElementById('sb-title').textContent = item.title;
+      document.getElementById('sb-subtitle').textContent = sb.subtitle;
+      document.getElementById('sb-overview').textContent = sb.overview;
+      document.getElementById('sb-scenario').textContent = sb.scenario;
+      document.getElementById('sb-hardware').innerHTML = sb.activeHardware.map(h => `<span class="chip">${h}</span>`).join('');
+      document.getElementById('sb-nations').innerHTML = sb.nations.map(n => `<span class="chip nation">${n}</span>`).join('');
+      document.getElementById('sb-depts').innerHTML = sb.departments.map(d => `<span class="chip dept">${d}</span>`).join('');
+      document.getElementById('sb-outcome').textContent = sb.outcome;
+      document.getElementById('subblog-modal').classList.add('open');
+    }
+
+    function stepSubBlog(delta) { openSubBlog(activeSubIdx + delta); }
+    function closeSubBlog() { document.getElementById('subblog-modal').classList.remove('open'); }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeSubBlog();
+    });
+
+    injectJsonLd(post);
+    if (window.location.hash === '#journal') {
+      showIndex();
+    } else {
+      showArticle();
+    }
+  </script>
+</body>
+</html>

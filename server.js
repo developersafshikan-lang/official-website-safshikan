@@ -20,6 +20,15 @@ app.get('/sitemap.xml', (req, res) => {
   res.type('application/xml').sendFile(path.join(distPath, 'sitemap.xml'));
 });
 
+// Standalone interactive blog articles served directly as-is
+app.get([
+  '/blogs/sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance',
+  '/blogs/sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance/'
+], (req, res) => {
+  res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+  res.sendFile(path.join(distPath, 'blogs', 'sentinel-vigilance-pro-crowd-inspection-monitoring-surveillance.html'));
+});
+
 // Serve static assets from dist/
 app.use(
   express.static(distPath, {
